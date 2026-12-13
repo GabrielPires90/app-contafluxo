@@ -21,7 +21,7 @@ Nas pesquisas de campo, a contagem do fluxo de veículos ainda é feita com pran
 
 | Login | Lista de contagens | Nova contagem (GPS) |
 |:---:|:---:|:---:|
-| <img src="docs/prints/01-login.PNG" width="220"> | <img src="docs/prints/02-lista.PNG" width="220"> | <img src="docs/prints/03-nova-contagem.PNG" width="220"> |
+| <img src="docs/prints/01-login.PNG" width="220"> | <img src="docs/prints/02-lista 2.PNG" width="220"> | <img src="docs/prints/03-nova-contagem.PNG" width="220"> |
 | **Tela de contagem** | **Detalhes e hora-pico** | **Perfil** |
 | <img src="docs/prints/04-contagem.PNG" width="220"> | <img src="docs/prints/05-detalhes.PNG" width="220"> | <img src="docs/prints/06-perfil.PNG" width="220"> |
 
